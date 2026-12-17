@@ -1,0 +1,6 @@
+customer_id,full_name,contact,region,updated_at
+C-1001,Ada Park,ada.park@example.com,Southeast,2026-11-30
+C-1002,Luis Ortega,luis.o@example.com,Midwest,2026-11-28
+C-1003,Mina Shah,,Northeast,2026-11-02
+C-1004,Tom Reyes,tom.reyes@example.com,,2026-10-15
+C-1005,Ana Lima,ana.lima@example.com,West,2026-11-29

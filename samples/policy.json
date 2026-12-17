@@ -1,0 +1,13 @@
+{
+  "dataset_owner": "Customer Data Steward",
+  "max_null_rate": 0.1,
+  "freshness_column": "updated_at",
+  "max_age_days": 30,
+  "columns": {
+    "customer_id": {"owner": "CRM Team", "required": true},
+    "full_name": {"owner": "CRM Team", "pii": true, "required": true},
+    "contact": {"owner": "CRM Team", "required": true},
+    "region": {"required": true},
+    "updated_at": {"owner": "Data Platform", "required": true}
+  }
+}
