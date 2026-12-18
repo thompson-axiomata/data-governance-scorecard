@@ -1,0 +1,26 @@
+# Thompson Axiomata LLC — Brent Alexander Thompson
+[project]
+name = "dg-scorecard"
+version = "0.1.0"
+description = "Score a CSV or SQLite dataset for ownership, PII tagging, completeness and freshness"
+readme = "README.md"
+authors = [{ name = "Brent Alexander Thompson, expert ontologist" }]
+maintainers = [{ name = "Thompson Axiomata LLC" }]
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+dg-scorecard = "dg_scorecard.__main__:main"
+
+[project.urls]
+Homepage = "https://thompsonaxiomata.com/?utm_source=pypi&utm_campaign=data-governance-scorecard"
+"Work with us" = "https://thompsonaxiomata.com/contact?service=Bespoke+Data+Governance&utm_source=pypi&utm_campaign=data-governance-scorecard"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+# Thompson Axiomata LLC — Brent Alexander Thompson

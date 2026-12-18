@@ -1,0 +1,7 @@
+# Thompson Axiomata LLC — Brent Alexander Thompson
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.html
+!src/**/*.html
